@@ -1,103 +1,86 @@
-<a href="https://zaidanikram.id">
-  <img src="./assets/header.svg" width="100%" alt="Zaidan Ikram, full-stack engineer in Jakarta. Available full-time for 12 months in 2027 through the BINUS Enrichment Program." />
-</a>
-
-<p align="center">
-  <a href="https://zaidanikram.id"><img src="https://readme-typing-svg.demolab.com?font=Geist+Mono&weight=500&size=16&duration=2600&pause=900&color=C9C8CC&center=true&vCenter=true&width=760&lines=%3E+Full-stack+engineer+%C2%B7+CS+%40+BINUS+University;%3E+Led+15+people+across+4+workstreams+on+FundChain;%3E+10+products+built+%C2%B7+web%2C+Android%2C+desktop%2C+on-chain;%3E+Full-time+in+2027+%C2%B7+BINUS+Enrichment+Program" alt="Typing intro" /></a>
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.webp" />
+  <img src="./assets/banner-light.webp" width="100%" alt="Zaidan Ikram, full-stack engineer, Jakarta" />
+</picture>
 </p>
 
-<p align="center">
-  <a href="https://zaidanikram.id"><img src="https://img.shields.io/badge/PORTFOLIO-zaidanikram.id-f2f1ee?style=for-the-badge&labelColor=111113" alt="Portfolio" /></a>
-  <img src="https://img.shields.io/badge/%E2%97%8F_AVAILABLE-FULL--TIME_2027-5fd39a?style=for-the-badge&labelColor=111113" alt="Available for full-time work from 2027" />
-  <img src="https://komarev.com/ghpvc/?username=k41ts&label=PROFILE+VIEWS&color=17171a&style=for-the-badge&labelColor=111113" alt="Profile views" />
-</p>
+I study computer science at BINUS University and have done paid development work since 2022. I build web apps, Android and Windows apps, and Solidity contracts, usually from the database schema to the screens.
 
-<br />
+I'm taking on freelance projects. From February 2027 to January 2028 I'll be working full-time as an Odoo developer at PT Japfa Comfeed Indonesia.
 
-<img src="./assets/div-01.svg" width="100%" alt="01 About" />
+[Portfolio](https://zaidanikram.id) · [CV](https://zaidanikram.id/cv/ZaidanIkram_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/zaidanikram/) · [kai@zaidanikram.id](mailto:kai@zaidanikram.id)
 
-```ts
-const kai = {
-  name:      "Zaidan Ikram",
-  role:      "Full-stack engineer · tech lead",
-  base:      "Jakarta, Indonesia · UTC+7",
-  study:     "Computer Science @ BINUS University (2024 → 2028)",
-  layers:    ["architecture", "data", "backend", "interface", "mobile"],
-  focus:     ["system design", "auth & RLS",
-              "payments", "offline-first sync"],
-  building:  "since 2022",
-  openTo:    "full-time · 12 months · 2027 (BINUS Enrichment Program)",
-};
-```
+## FundChain
 
-<img src="./assets/div-02.svg" width="100%" alt="02 Leadership" />
+<a href="https://zaidanikram.id/work/fundchain"><img src="./assets/fundchain.webp" width="100%" alt="FundChain home page listing student fundraising campaigns with their progress" /></a>
 
-<a href="https://zaidanikram.id/work/fundchain">
-  <img src="./assets/feature-fundchain.svg" width="100%" alt="FundChain, a university project: tech lead for a team of 15 across 4 workstreams, 99 Jira tasks, 19 spec conflicts resolved." />
-</a>
+A fundraising platform for BINUS students. Every donation marked paid is hashed and written to the Sepolia testnet, and each one has a proof page that recomputes the hash in your browser. If someone edits a donation in the database afterwards, the campaign freezes.
 
-<img src="./assets/div-03.svg" width="100%" alt="03 Built" />
+I was tech lead for a team of 15. Before anyone wrote code I went through 27 planning docs and settled the 19 places where they contradicted each other. Then I built the base (NestJS API, React web app, Hardhat contract) and ran the sprints and code review.
 
-<p align="center">
-  <a href="https://passinglab.id"><img src="./assets/card-passinglab.svg" width="49%" alt="PassingLab" /></a>
-  <a href="https://hakaikol.vercel.app"><img src="./assets/card-hakaikol.svg" width="49%" alt="HakaiKOL" /></a>
-  <a href="https://hakaitask.my.id"><img src="./assets/card-hakaitask.svg" width="49%" alt="HakaiTask" /></a>
-  <a href="https://github.com/k41ts/shiki"><img src="./assets/card-shiki.svg" width="49%" alt="Shiki" /></a>
-  <a href="https://pokerizz.vercel.app"><img src="./assets/card-pokerizz.svg" width="49%" alt="Pokerizz" /></a>
-  <a href="https://github.com/k41ts/hakaimusic"><img src="./assets/card-hakaimusic.svg" width="49%" alt="HakaiMusic" /></a>
-  <a href="https://github.com/k41ts/kaicash"><img src="./assets/card-kaicash.svg" width="49%" alt="KaiCash" /></a>
-  <a href="https://collatera-app.vercel.app"><img src="./assets/card-collatera.svg" width="49%" alt="Collatera" /></a>
-  <a href="https://flescrow.vercel.app"><img src="./assets/card-escrow.svg" width="49%" alt="Freelance Escrow" /></a>
-  <a href="https://zaidanikram.id"><img src="./assets/card-more.svg" width="49%" alt="See the full work at zaidanikram.id" /></a>
-</p>
+[Case study](https://zaidanikram.id/work/fundchain) · [Live site](https://fundchain-web.vercel.app) · [Code](https://github.com/Fundchainbinus/fundchain)
 
-<img src="./assets/div-04.svg" width="100%" alt="04 The lab" />
+## Other projects
 
-| Experiment | What it is | Stack |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://passinglab.id"><img src="./assets/passinglab.webp" width="100%" alt="PassingLab landing page" /></a>
+      <p><b>PassingLab</b><br />Practice exams for UTBK, Indonesia's university entrance test. Freelance work in a team of two, moving an old Laravel app to Next.js. Answers keep saving when the tab is hidden, and the server owns the timer. Launching soon.</p>
+      <p><a href="https://passinglab.id">Site</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/k41ts/hakaimusic"><img src="./assets/hakaimusic.webp" width="100%" alt="HakaiMusic home, now playing and queue screens on Android" /></a>
+      <p><b>HakaiMusic</b><br />Android music player in Kotlin and Jetpack Compose. Library, queue and downloads live on the phone, so it works offline. Two playback engines share one media session, which keeps the lock screen controls working when it switches.</p>
+      <p><a href="https://github.com/k41ts/hakaimusic">Code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/k41ts/shiki"><img src="./assets/shiki.webp" width="100%" alt="Shiki panel with a clock, calendar, focus timer and to-do list" /></a>
+      <p><b>Shiki</b><br />Voice assistant for Windows, written in Rust with Tauri. Hold Ctrl+Win and speak everyday Indonesian to type, open apps, play music, or send a file on WhatsApp. It asks before it sends.</p>
+      <p><a href="https://github.com/k41ts/shiki">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://pokerizz.vercel.app"><img src="./assets/pokerizz.webp" width="100%" alt="Pokerizz menu, hand and round result screens" /></a>
+      <p><b>Pokerizz</b><br />Two-player poker duel where the gap between your combos becomes damage. Play friends online, go ranked, or practise against a bot. The game rules are one pure reducer with 50 unit tests.</p>
+      <p><a href="https://pokerizz.vercel.app">Play</a> · <a href="https://github.com/k41ts/pokerizz">Code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://hakaitask.my.id"><img src="./assets/hakaitask.webp" width="100%" alt="HakaiTask calendar for October 2026" /></a>
+      <p><b>HakaiTask</b><br />Task manager you text in Indonesian. A hand-written dictionary, with no AI, turns "lusa jam 3an" into a task for the day after tomorrow around three. Works offline. Built in a team of two.</p>
+      <p><a href="https://hakaitask.my.id">Site</a> · <a href="https://github.com/k41ts/hakaitask">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kai6v.itch.io/horrorisme"><img src="./assets/horrorisme.webp" width="100%" alt="The faceless man in a suit who hunts players in Horrorisme" /></a>
+      <p><b>Horrorisme</b><br />Co-op horror game in Unity. Find six glowing items in an abandoned school and carry them to the altar, alone or with friends through a room code. Free for Windows, still in development.</p>
+      <p><a href="https://kai6v.itch.io/horrorisme">Download</a></p>
+    </td>
+  </tr>
+</table>
+
+Smaller ones:
+
+- [Collatera](https://github.com/k41ts/collatera): IOUs that both sides sign on-chain without paying gas. Hackathon prototype, team of five.
+- [Freelance Escrow](https://github.com/k41ts/freelanceescrow): a contract that holds a freelancer's pay and releases it per milestone. University project, team of five.
+- [KaiCash](https://github.com/k41ts/kaicash): Android money tracker you can pair with a parent.
+- [ClaudeLimitWatch](https://github.com/k41ts/claudelimitwatch): desktop overlay that shows Claude usage limits across several accounts.
+
+## What I work with
+
+| | Tools | Used in |
 | :-- | :-- | :-- |
-| [**KaiLocate**](https://github.com/k41ts/kailocate) | Real-time location sharing app with Google Maps | `React Native` `Expo` `Firebase` |
-| [**Hypercar Garage**](https://github.com/k41ts/hypercar-garage) | Cinematic 3D showcase: SF90 XX, Revuelto, Senna | `Three.js` `Vite` |
-| [**ClaudeLimitWatch**](https://github.com/k41ts/claudelimitwatch) | Monitors and tracks Claude usage limits | `Python` |
-| [**KaiAlpha**](https://github.com/k41ts/kaialpha) | Personal stock analyst: news, fundamentals, charts | `React` `Vite` `Recharts` |
-| [**EduQuest**](https://github.com/k41ts/EduQuest) | Adaptive, gamified learning platform | `React` `Vite` `Firebase` |
-| [**Agrichain**](https://github.com/k41ts/agrichain) | Agriculture prototype on a blockchain | `HTML` `JavaScript` |
+| Web | TypeScript, React, Next.js, Tailwind | FundChain, PassingLab, Pokerizz |
+| Backend | NestJS, Prisma, Drizzle, Laravel | FundChain, PassingLab, freelance work |
+| Data | PostgreSQL, Supabase, Firebase | PassingLab, Pokerizz, KaiCash |
+| Mobile | Kotlin, Jetpack Compose, React Native | HakaiMusic, KaiCash |
+| Desktop and games | Rust, Tauri, Unity, C# | Shiki, Horrorisme |
+| Contracts | Solidity, Hardhat, OpenZeppelin, ethers | FundChain, Freelance Escrow, Collatera |
 
-<img src="./assets/div-05.svg" width="100%" alt="05 Loadout" />
-
-<p align="center">
-  <sub><code>LANGUAGES</code></sub><br />
-  <img src="https://skillicons.dev/icons?i=ts,js,kotlin,rust,py,solidity,php,java&theme=dark" alt="TypeScript, JavaScript, Kotlin, Rust, Python, Solidity, PHP, Java" />
-</p>
-<p align="center">
-  <sub><code>INTERFACE · MOBILE</code></sub><br />
-  <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,threejs,androidstudio,tauri&theme=dark" alt="React, Next.js, Vite, Tailwind, Three.js, Android Studio, Tauri" />
-</p>
-<p align="center">
-  <sub><code>BACKEND · DATA</code></sub><br />
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,laravel,prisma,postgres,supabase,firebase,mysql&theme=dark" alt="Node.js, NestJS, Laravel, Prisma, PostgreSQL, Supabase, Firebase, MySQL" />
-</p>
-<p align="center">
-  <sub><code>SHIP · OPERATE</code></sub><br />
-  <img src="https://skillicons.dev/icons?i=docker,git,github,vercel,figma&theme=dark" alt="Docker, Git, GitHub, Vercel, Figma" />
-</p>
-
-<img src="./assets/div-06.svg" width="100%" alt="06 Telemetry" />
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=k41ts&background=111113&border=242427&stroke=242427&ring=f2f1ee&fire=e0a85a&currStreakNum=f2f1ee&sideNums=f2f1ee&currStreakLabel=f2f1ee&sideLabels=8f8e93&dates=5d5c62&border_radius=16" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/k41ts/k41ts/output/snake.svg" width="100%" alt="Snake eating the contribution grid" />
-</p>
-
-<img src="./assets/div-07.svg" width="100%" alt="07 Contact" />
-
-<p align="center">
-  <a href="https://zaidanikram.id"><img src="https://img.shields.io/badge/WEB-zaidanikram.id-17171a?style=for-the-badge&logo=googlechrome&logoColor=f2f1ee&labelColor=111113" alt="Website" /></a>
-  <a href="https://www.linkedin.com/in/zaidanikram/"><img src="https://img.shields.io/badge/LINKEDIN-zaidanikram-17171a?style=for-the-badge&logo=linkedin&logoColor=f2f1ee&labelColor=111113" alt="LinkedIn" /></a>
-  <a href="mailto:276kai@gmail.com"><img src="https://img.shields.io/badge/MAIL-276kai%40gmail.com-17171a?style=for-the-badge&logo=gmail&logoColor=f2f1ee&labelColor=111113" alt="Email" /></a>
-  <a href="https://www.instagram.com/kai6v/"><img src="https://img.shields.io/badge/INSTAGRAM-kai6v-17171a?style=for-the-badge&logo=instagram&logoColor=f2f1ee&labelColor=111113" alt="Instagram" /></a>
-</p>
-
-<p align="center"><sub><code>// Jakarta, UTC+7</code></sub></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=k41ts&hide_border=true&disable_animations=true&background=00000000&stroke=3d444d&ring=f0f6fc&fire=f0f6fc&currStreakNum=f0f6fc&sideNums=f0f6fc&currStreakLabel=f0f6fc&sideLabels=9198a1&dates=9198a1" />
+  <img src="https://streak-stats.demolab.com?user=k41ts&hide_border=true&disable_animations=true&background=00000000&stroke=d1d9e0&ring=1f2328&fire=1f2328&currStreakNum=1f2328&sideNums=1f2328&currStreakLabel=1f2328&sideLabels=59636e&dates=59636e" alt="Total contributions, current streak and longest streak on GitHub" />
+</picture>
